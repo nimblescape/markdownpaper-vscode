@@ -175,6 +175,15 @@ describe('the markup', () => {
     expect(names).not.toContain(nodeNames.anchor);
     expect(names).not.toContain(nodeNames.sources);
   });
+
+  it('leaves the comment of the format of another tool to the editor, which hides it and keeps it (decision 85)', () => {
+    const course = '<!-- nimblescape-course v1.0.0 tutorial spec=https://github.com/nimblescape/course-vscode/blob/main/docs/format.md\nKeep this comment as it is.\n-->';
+    const withCourse = `${course}\n\n${text}`;
+    const editor = open(withCourse);
+    expect(editor.tiptap.state.doc.firstChild?.type.name).toBe('formatComment');
+    expect(document.body.textContent ?? '').not.toContain('nimblescape-course');
+    expect(editor.getMarkdown()).toBe(withCourse);
+  });
 });
 
 describe('the generated parts', () => {

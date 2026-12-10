@@ -2249,6 +2249,11 @@ nimblescape Markdown is public, so CI reads it without a token
 - Backspace and Delete jump over the hidden anchors and markers in the line.
   A database of the sources that an edit of the user deletes goes back to
   the end of the document.
+- The comments of the format of the tools of nimblescape, for example of
+  the course module, are hidden in the editor and in the clean editing view
+  and stay as they are ([decision 85](#decisions); the comments of the
+  format of nimblescape Markdown,
+  [R-SRC-004](https://github.com/nimblescape/markdown/blob/main/docs/source.md#r-src-004)).
 - In the pages of the editor, the anchors of the entries stay, so that the
   citations go to their entries, and the other markup has no output.
 - The part of the plugin in the extension connects through
@@ -2820,6 +2825,13 @@ requirement ([R-GEN-007](#r-gen-007)).
     step writes them from the citations, the headings and the captions at
     each save. The other choice was to delete such a part as a whole, with
     its hidden anchor or markers, until the next save writes it again.
+85. **The comments of the format of the tools are hidden**
+    ([R-EDIT-001](#r-edit-001)): the Markdown Editor of a paper hides the
+    comment of the format of each tool of nimblescape, for example of the
+    course module, and keeps it at its place, as the Text Editor of
+    Markdown Notes does (decision 89 of Markdown Notes). The library
+    nimblescape Markdown finds these comments. The other choice was to
+    show them gray and read-only.
 
 ## Open questions
 

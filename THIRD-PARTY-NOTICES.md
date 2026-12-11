@@ -101,8 +101,8 @@ English, Spanish, French and Italian.
 | [@pdf-lib/upng](#pdf-libupng) | 1.0.1 | MIT |
 | [pako](#pako) | 1.0.11 | (MIT AND Zlib) |
 | [tslib](#tslib) | 1.14.1 | 0BSD |
-| [citeproc](#citeproc) | 2.4.63 | CPAL-1.0 OR AGPL-1.0 |
-| [@nimblescape/plantuml](#nimblescapeplantuml) | 0.2.2 | MIT |
+| [citeproc](#citeproc) | 2.5.0 | CPAL-1.0 OR AGPL-1.0 |
+| [@nimblescape/plantuml](#nimblescapeplantuml) | 0.3.0 | MIT |
 | [@nimblescape/markdownnotes](#nimblescapemarkdownnotes) | 0.1.0 | MIT |
 
 | Package in `paged.polyfill.js` | Version | License |
@@ -1034,7 +1034,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 citeproc-js by Frank Bennett, the package `citeproc` of npm. Source code:
 <https://github.com/juris-m/citeproc-js>; the file of the package,
 `citeproc_commonjs.js`, is at
-<https://registry.npmjs.org/citeproc/-/citeproc-2.4.63.tgz>. The package lets
+<https://registry.npmjs.org/citeproc/-/citeproc-2.5.0.tgz>. The package lets
 its user choose the Common Public Attribution License 1.0 (CPAL) or the GNU
 Affero General Public License; nimblescape Markdown Paper uses it under the
 CPAL 1.0, bundles its file without changes, and adds no attribution of

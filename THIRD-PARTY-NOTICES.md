@@ -92,7 +92,7 @@ English, Spanish, French and Italian.
 | [highlight.js](#highlightjs) | 11.11.2 | BSD-3-Clause |
 | [@decimalturn/toml-patch](#decimalturntoml-patch) | 3.3.2 | MIT |
 | [jsonc-parser](#jsonc-parser) | 3.3.1 | MIT |
-| [@cfworker/json-schema](#cfworkerjson-schema) | 4.1.3 | MIT |
+| [@cfworker/json-schema](#cfworkerjson-schema) | 4.1.6 | MIT |
 | [diff](#diff) | 9.0.0 | BSD-3-Clause |
 | [yaml](#yaml) | 2.9.1 | ISC |
 | [hyphen](#hyphen) | 1.14.1 | ISC |
